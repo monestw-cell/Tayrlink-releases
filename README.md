@@ -5,10 +5,10 @@
 Move photos, videos, apps and files between Android phones with no internet. Free, no ads.
 
 - الموقع / Website: https://tayrlink.vercel.app
-- النسخة الحالية / Current version: 1.0.6 — [TayrLink.apk](TayrLink.apk)
-- Windows / ويندوز: 1.0.1 — [TayrLink-Windows.exe](TayrLink-Windows.exe), SHA-256 `649e0598cd566963127c4ca58a102ad182030b2c19d268a5a711549bb6584fae`
-- SHA-256 (APK): `5e69a72ce03647d83a91b7d671419b39383b2fa6b3214ede92864c6ee9d652b9`
-- ما الجديد / What's new: [RELEASE-NOTES-1.0.6.md](RELEASE-NOTES-1.0.6.md)
+- النسخة الحالية / Current version: 1.0.7 — [TayrLink.apk](TayrLink.apk)
+- Windows / ويندوز: 1.0.1 — [TayrLink-Windows.exe](TayrLink-Windows.exe), SHA-256 `c6da86fc62ff7e1e2dbcd1911eccc732a3a820bcaaecec3c76edd75e0934ae3d`
+- SHA-256 (APK): `538fdd5a9971bf1150dbcef7594f0a683efad871b8fdf5bf15b47b91dc3833f2`
+- ما الجديد / What's new: [RELEASE-NOTES-1.0.7.md](RELEASE-NOTES-1.0.7.md)
 
 ### Windows 1.0.2 x64
 
